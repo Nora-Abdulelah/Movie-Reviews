@@ -5,6 +5,7 @@ import { FaGlobe } from "react-icons/fa";
 import axios from "axios";
 
 const UserProfile = () => {
+// eslint-disable-next-line no-unused-vars
   const [user, setUser] = useState(null);
   const [editMode, setEditMode] = useState(false);
   const [updatedName, setUpdatedName] = useState("");

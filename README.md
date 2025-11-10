@@ -6,11 +6,34 @@ A full-stack movie review app built with **React**, **Express**, and **MongoDB A
 
 ## Features
 
-- View a list of movies
-- Add new movie reviews
-- Secure backend with JWT authentication
-- Cloud database via MongoDB Atlas
-- Local development with environment variables
+-  **Secure Login** using JWT authentication to protect user sessions  
+-  **MongoDB Atlas Integration** for cloud-based data storage and scalability  
+-  **User Profile Page** where users can edit their personal info and reviews  
+-  **Favorites List** to save preferred movies  
+-  **Watchlist** to keep track of movies to watch later  
+-  **Comment System** with user name and timestamp displayed under each movie  
+-  **Movie Listing** with responsive UI for browsing available titles  
+-  **Add Movie Reviews** with rating and description  
+-  **Environment Configuration** using `.env` files for local development  
+
+---
+
+## 🖼️ Screenshots
+
+### Landing Page
+![Landing Page](screenshots/landing.png)
+
+### Home Page
+![Home Page - Grid View](screenshots/home-1.png)  
+![Home Page - Scroll View](screenshots/home-2.png)
+
+### Movie Details Page
+![Movie Details - Info](screenshots/details-1.png)  
+![Movie Details - Comments](screenshots/details-2.png)
+
+### Profile Page
+![Profile Page - Info](screenshots/profile-1.png)  
+![Profile Page - Reviews](screenshots/profile-2.png)
 
 ---
 
